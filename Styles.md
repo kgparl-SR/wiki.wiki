@@ -1,7 +1,4 @@
-Set '''text''' color by using 
-<span style="color:#000080">'''<nowiki><span style="color:#FF0000"></nowiki>'''</span> 
-<span style="color:#FF0000">This text will be red</span>
-<span style="color:#000080">'''<nowiki></span></nowiki>'''</span>
+
 == Other colors ==
 {| align=center cellspacing="1" cellpadding="1" style="background: #f7f8ff; border: 1px solid #88a; padding: 5px; font-size: 90%; width: 88%;"
 |- 
